@@ -1,0 +1,9 @@
+<svg viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg" class="logo-draw-svg">
+  <!-- Person with raised arms -->
+  <circle cx="66" cy="46" r="10" stroke="#1EA7E1" stroke-width="4" class="draw-path"/>
+  <path d="M40 34 C54 58, 66 66, 66 86 C66 66, 78 58, 94 34" stroke="#2E3192" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" class="draw-path"/>
+  <!-- Stylized R curve -->
+  <path d="M68 68 L112 68 C134 68, 138 98, 110 106 L82 110 L134 146" stroke="#8E2A9E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" class="draw-path"/>
+  <!-- Organic Leaf -->
+  <path d="M44 96 C32 116, 46 138, 66 146 C68 124, 58 106, 44 96 Z" stroke="#0B5D3B" stroke-width="4" stroke-linejoin="round" class="draw-path"/>
+</svg>
