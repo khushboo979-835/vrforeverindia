@@ -3,7 +3,7 @@ $pageTitle = 'Contact Us';
 require_once __DIR__ . '/includes/header.php';
 $preProduct = trim($_GET['product'] ?? '');
 ?>
-<section class="page-banner">
+<section class="section-cream" style="padding:130px 0 60px;">
   <div class="container">
     <h1><?= e(t('nav_contact')) ?></h1>
     <div class="breadcrumb"><a href="<?= e(url('index.php')) ?>"><?= e(t('nav_home')) ?></a> / <span><?= e(t('nav_contact')) ?></span></div>

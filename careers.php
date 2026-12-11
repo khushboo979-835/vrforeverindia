@@ -3,7 +3,7 @@ $pageTitle = 'Careers';
 require_once __DIR__ . '/includes/header.php';
 $jobs = getDB()->query("SELECT * FROM jobs WHERE status = 1 AND (last_date IS NULL OR last_date >= CURDATE()) ORDER BY id DESC")->fetchAll();
 ?>
-<section class="page-banner">
+<section class="section-cream" style="padding:130px 0 60px;">
   <div class="container">
     <h1><?= e(t('nav_careers')) ?></h1>
     <div class="breadcrumb"><a href="<?= e(url('index.php')) ?>"><?= e(t('nav_home')) ?></a> / <span><?= e(t('nav_careers')) ?></span></div>

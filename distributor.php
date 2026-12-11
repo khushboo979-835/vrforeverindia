@@ -8,7 +8,7 @@ foreach ($items as $it) {
     $grouped[$it['content_type']][] = $it;
 }
 ?>
-<section class="page-banner">
+<section class="section-cream" style="padding:130px 0 60px;">
   <div class="container">
     <h1><?= e(t('nav_distributor')) ?></h1>
     <div class="breadcrumb"><a href="<?= e(url('index.php')) ?>"><?= e(t('nav_home')) ?></a> / <span><?= e(t('nav_distributor')) ?></span></div>

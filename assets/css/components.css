@@ -12,7 +12,7 @@
   box-shadow: 0 4px 24px rgba(0,0,0,0.06);
 }
 .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 74px; padding: 0 32px; max-width: 1380px; margin: 0 auto; }
-.brand-logo img { height: 42px; width: auto; background: rgba(255,255,255,0.9); padding: 4px 8px; border-radius: 8px; }
+.brand-logo img { height: 56px; width: auto; object-fit: contain; background: rgba(255,255,255,0.95); padding: 4px 10px; border-radius: 10px; }
 .nav-menu { display: flex; align-items: center; gap: 28px; font-size: 0.9rem; font-weight: 500; }
 .nav-right { display: flex; align-items: center; gap: 10px; }
 .lang-pill { display: flex; gap: 4px; background: rgba(255,255,255,0.18); padding: 4px; border-radius: 999px; }
