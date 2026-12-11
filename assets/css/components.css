@@ -1,121 +1,78 @@
-/* Header Glass Pill, Mega Menu, Bento Grid, Product Cards, Drawer & Footer */
+/* Editorial Header, Cream Cards, Numbered Badges & Dark Editorial Footer */
 .site-header {
-  position: fixed; top: 14px; left: 50%; transform: translateX(-50%);
-  width: calc(100% - 32px); max-width: 1320px; z-index: 1000;
-  border-radius: var(--radius-pill);
-  transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
-  background: rgba(255, 255, 255, 0.85);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
-  border: 1px solid rgba(255, 255, 255, 0.6);
-  box-shadow: 0 10px 30px rgba(18, 8, 42, 0.08);
+  position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(10px);
+  color: #fff;
 }
 .site-header.scrolled {
-  top: 10px;
-  background: rgba(255, 255, 255, 0.94);
-  box-shadow: 0 14px 40px rgba(18, 8, 42, 0.14);
+  background: rgba(255, 255, 255, 0.96);
+  color: var(--text);
+  box-shadow: 0 4px 24px rgba(0,0,0,0.06);
 }
-.nav-inner { display: flex; align-items: center; justify-content: space-between; height: 68px; padding: 0 22px; gap: 16px; }
-.brand-logo img { height: 44px; width: auto; object-fit: contain; }
-.nav-menu { display: flex; align-items: center; gap: 22px; }
-.nav-menu a { font-weight: 600; font-size: 0.9rem; color: var(--text); position: relative; }
-.nav-menu a:hover, .nav-menu a.active { color: var(--primary-purple); }
+.nav-inner { display: flex; align-items: center; justify-content: space-between; height: 74px; padding: 0 32px; max-width: 1380px; margin: 0 auto; }
+.brand-logo img { height: 42px; width: auto; background: rgba(255,255,255,0.9); padding: 4px 8px; border-radius: 8px; }
+.nav-menu { display: flex; align-items: center; gap: 28px; font-size: 0.9rem; font-weight: 500; }
 .nav-right { display: flex; align-items: center; gap: 10px; }
+.lang-pill { display: flex; gap: 4px; background: rgba(255,255,255,0.18); padding: 4px; border-radius: 999px; }
+.site-header.scrolled .lang-pill { background: var(--cream); }
+.lang-pill a { padding: 3px 9px; border-radius: 999px; font-size: 0.75rem; font-weight: 600; }
+.lang-pill a.active { background: var(--dark); color: #fff; }
+.nav-toggle { display: none; background: none; border: none; font-size: 1.5rem; cursor: pointer; color: inherit; }
 
-.lang-pill { display: flex; gap: 4px; background: var(--bg-soft); padding: 4px; border-radius: var(--radius-pill); }
-.lang-pill a { padding: 4px 10px; border-radius: var(--radius-pill); font-size: 0.76rem; font-weight: 700; color: var(--muted); }
-.lang-pill a.active { background: var(--primary-purple); color: #fff; }
-
-.nav-toggle { display: none; background: none; border: none; font-size: 1.5rem; cursor: pointer; color: var(--deep-indigo); }
-
-/* Mega Menu */
-.has-mega { position: relative; }
-.mega-menu {
-  position: absolute; top: 100%; left: 50%; transform: translateX(-50%) translateY(12px);
-  width: 560px; background: #fff; border-radius: 24px; padding: 20px;
-  box-shadow: var(--shadow-lg); border: 1px solid var(--border);
-  display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px;
-  opacity: 0; visibility: hidden; pointer-events: none; transition: all 0.25s ease;
+/* Cream Product & Category Cards */
+.cream-card {
+  background: var(--cream); border-radius: 18px; padding: 22px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative; display: flex; flex-direction: column;
 }
-.has-mega:hover .mega-menu { opacity: 1; visibility: visible; pointer-events: auto; transform: translateX(-50%) translateY(6px); }
-.mega-item { display: flex; align-items: center; gap: 12px; padding: 10px 14px; border-radius: 14px; transition: background 0.2s; }
-.mega-item:hover { background: var(--bg-soft); }
-
-/* Product Card (3D Tilt + Blob) */
-.prod-card {
-  background: #fff; border-radius: var(--radius-card); border: 1px solid var(--border);
-  padding: 22px; transition: transform 0.3s ease, box-shadow 0.3s ease;
-  position: relative; overflow: hidden; display: flex; flex-direction: column;
+.cream-card:hover { transform: translateY(-6px); box-shadow: 0 18px 36px rgba(0,0,0,0.07); }
+.cream-card-img { height: 220px; display: flex; align-items: center; justify-content: center; margin: 14px 0; overflow: hidden; }
+.cream-card-img img { max-height: 100%; width: auto; object-fit: contain; transition: transform 0.35s ease; }
+.cream-card:hover .cream-card-img img { transform: scale(1.06); }
+.cat-pill-badge {
+  position: absolute; top: 16px; right: 16px; background: #fff; color: var(--text);
+  padding: 4px 12px; border-radius: 999px; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase;
 }
-.prod-card:hover { box-shadow: var(--shadow-lg); }
-.prod-visual {
-  height: 230px; border-radius: 20px; background: var(--bg-soft);
-  display: flex; align-items: center; justify-content: center;
-  position: relative; overflow: hidden; margin-bottom: 18px; padding: 16px;
-}
-.prod-blob {
-  position: absolute; width: 150px; height: 150px; border-radius: 50%;
-  background: var(--prod-accent, var(--primary-purple)); opacity: 0.14; filter: blur(18px);
-}
-.prod-visual img { max-height: 100%; width: auto; object-fit: contain; position: relative; z-index: 1; transition: transform 0.35s ease; }
-.prod-card:hover .prod-visual img { transform: scale(1.07) rotate(-2deg); }
-.prod-badge {
-  position: absolute; top: 12px; left: 12px; z-index: 2;
-  padding: 4px 12px; border-radius: var(--radius-pill);
-  background: var(--accent-green); color: #fff; font-size: 0.72rem; font-weight: 700;
+.num-badge {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 32px; height: 32px; border-radius: 8px; background: var(--cream-dark);
+  font-size: 0.82rem; font-weight: 700; color: var(--text); margin-bottom: 10px;
 }
 
-/* Bento Grid */
-.bento-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
-.bento-tile { border-radius: var(--radius-card); padding: 28px; background: #fff; border: 1px solid var(--border); box-shadow: var(--shadow-sm); }
-.bento-span-2 { grid-column: span 2; }
+/* Dark Editorial Footer */
+.site-footer { background: var(--dark); color: #b8b8b8; padding: 64px 0 24px; overflow: hidden; }
+.footer-top-links { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; padding-bottom: 36px; border-bottom: 1px solid rgba(255,255,255,0.1); font-size: 0.9rem; }
+.footer-mid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; padding: 40px 0; }
+.footer-wordmark {
+  font-family: var(--font-serif); font-weight: 500; font-size: clamp(3.6rem, 13vw, 11.5rem);
+  line-height: 0.9; color: #fff; text-align: center; letter-spacing: -0.03em;
+  margin-top: 10px; user-select: none;
+}
 
-/* Enquiry Drawer */
-.drawer-backdrop { position: fixed; inset: 0; background: rgba(18, 8, 42, 0.55); z-index: 2000; display: none; }
+/* Drawer */
+.drawer-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,0.5); z-index: 2000; display: none; }
 .drawer-backdrop.open { display: block; }
 .enquiry-drawer {
-  position: fixed; top: 0; right: -460px; width: 100%; max-width: 440px; height: 100vh;
-  background: #fff; z-index: 2001; padding: 32px 26px; overflow-y: auto;
-  box-shadow: -10px 0 40px rgba(0,0,0,0.18); transition: right 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+  position: fixed; top: 0; right: -440px; width: 100%; max-width: 420px; height: 100vh;
+  background: #fff; z-index: 2001; padding: 30px 24px; overflow-y: auto; transition: right 0.35s ease;
 }
 .enquiry-drawer.open { right: 0; }
 
-/* Dark Gradient Footer */
-.site-footer { background: var(--bg-dark); color: #cfc9e2; padding: 80px 0 30px; position: relative; overflow: hidden; }
-.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.2fr; gap: 36px; margin-bottom: 50px; position: relative; z-index: 2; }
-.site-footer h4 { color: #fff; margin-bottom: 16px; }
-.site-footer ul { list-style: none; }
-.site-footer ul li { margin-bottom: 10px; font-size: 0.92rem; }
-.site-footer ul a:hover { color: var(--accent-orange); }
-.footer-wordmark {
-  font-family: var(--font-heading); font-weight: 800; font-size: clamp(3rem, 11vw, 9.5rem);
-  text-align: center; line-height: 0.95; color: transparent;
-  -webkit-text-stroke: 1.5px rgba(255,255,255,0.14);
-  margin: 20px 0; user-select: none; transition: color 0.4s ease;
-}
-.footer-wordmark:hover { color: rgba(255,255,255,0.08); }
-
 .whatsapp-float {
-  position: fixed; bottom: 24px; right: 24px; z-index: 999;
-  width: 54px; height: 54px; border-radius: 50%; background: #25D366; color: #fff;
-  display: flex; align-items: center; justify-content: center; font-size: 1.5rem;
-  box-shadow: 0 8px 24px rgba(37, 211, 102, 0.4);
+  position: fixed; bottom: 24px; right: 24px; z-index: 999; width: 52px; height: 52px;
+  border-radius: 50%; background: #25D366; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.4rem;
 }
 .back-to-top {
-  position: fixed; bottom: 88px; right: 28px; z-index: 998;
-  width: 44px; height: 44px; border-radius: 50%; background: var(--primary-purple); color: #fff;
-  border: none; cursor: pointer; display: none; align-items: center; justify-content: center;
+  position: fixed; bottom: 86px; right: 28px; z-index: 998; width: 42px; height: 42px;
+  border-radius: 50%; background: var(--dark); color: #fff; border: none; cursor: pointer; display: none; align-items: center; justify-content: center;
 }
 .back-to-top.show { display: flex; }
 
 @media (max-width: 992px) {
   .nav-toggle { display: block; }
-  .nav-menu {
-    display: none; position: fixed; top: 84px; left: 16px; right: 16px;
-    background: #fff; border-radius: 24px; padding: 24px; flex-direction: column;
-    box-shadow: var(--shadow-lg);
-  }
+  .nav-menu { display: none; position: fixed; top: 74px; left: 16px; right: 16px; background: #fff; color: var(--text); border-radius: 16px; padding: 20px; flex-direction: column; box-shadow: 0 20px 40px rgba(0,0,0,0.15); }
   .nav-menu.open { display: flex; }
-  .bento-grid, .footer-grid { grid-template-columns: 1fr; }
-  .bento-span-2 { grid-column: span 1; }
+  .footer-mid { grid-template-columns: 1fr; }
 }
