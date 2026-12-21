@@ -1,46 +1,47 @@
-/* VR Forever — Editorial Luxury Wellness Design System */
+/* VR Forever — Botanical Luxury Editorial Design System */
 :root {
-  --primary-purple: #8E2A9E;
-  --deep-indigo: #2E3192;
+  --forest: #14241B;
+  --forest-light: #1D3326;
+  --gold: #E5D3B3;
+  --gold-muted: #C8B08A;
+  --ivory: #FAF7F2;
+  --ivory-dark: #EFE9DF;
   --accent-orange: #F15A29;
   --accent-green: #0B5D3B;
-  --cream: #FFF6ED;
-  --cream-dark: #F7EBDD;
-  --dark: #161616;
-  --bg: #FFFFFF;
   --text: #1A1A1A;
-  --muted: #666666;
-  --border: #EAE4DC;
-  --font-serif: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
-  --font-sans: 'Inter', 'Plus Jakarta Sans', sans-serif;
+  --muted: #5C635E;
+  --border: rgba(20, 36, 27, 0.12);
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Inter', sans-serif;
 }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { font-size: 16px; }
-body { font-family: var(--font-sans); color: var(--text); background: var(--bg); line-height: 1.6; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+body { font-family: var(--font-sans); color: var(--text); background: var(--ivory); line-height: 1.6; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
 
-h1, h2, .font-serif { font-family: var(--font-serif); font-weight: 500; line-height: 1.08; letter-spacing: -0.02em; color: var(--text); }
+h1, h2, .font-serif { font-family: var(--font-serif); font-weight: 500; line-height: 1.06; letter-spacing: -0.02em; }
 h1 { font-size: clamp(2.8rem, 6vw, 5.2rem); }
-h2 { font-size: clamp(2.1rem, 4.2vw, 3.5rem); }
-h3, h4 { font-family: var(--font-sans); font-weight: 600; color: var(--text); }
-a { color: inherit; text-decoration: none; transition: opacity 0.25s, color 0.25s; }
+h2 { font-size: clamp(2.1rem, 4.2vw, 3.6rem); }
+h3, h4 { font-family: var(--font-sans); font-weight: 600; }
+a { color: inherit; text-decoration: none; transition: all 0.25s ease; }
 img { max-width: 100%; height: auto; display: block; }
 
 .container { width: 100%; max-width: 1320px; margin: 0 auto; padding: 0 28px; }
 .section { padding: clamp(64px, 7vw, 104px) 0; position: relative; }
-.section-cream { background: var(--cream); }
+.section-forest { background: var(--forest); color: #fff; }
+.section-ivory { background: var(--ivory); color: var(--text); }
+.gold-italic { font-family: var(--font-serif); font-style: italic; color: var(--gold); font-weight: 500; }
+.eyebrow { font-size: 0.76rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent-orange); margin-bottom: 10px; display: block; }
 
-.btn {
-  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-  padding: 12px 26px; border-radius: 999px; font-weight: 500; font-size: 0.9rem;
-  border: 1px solid transparent; cursor: pointer; transition: all 0.25s ease;
-}
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 13px 28px; border-radius: 999px; font-weight: 500; font-size: 0.9rem; border: 1px solid transparent; cursor: pointer; transition: all 0.25s ease; }
 .btn-primary { background: var(--accent-orange); color: #fff; }
 .btn-primary:hover { background: #d9491b; transform: translateY(-2px); }
-.btn-dark { background: var(--dark); color: #fff; }
-.btn-dark:hover { background: #333; }
-.btn-outline { border-color: #d5cfc7; color: var(--text); background: transparent; }
-.btn-outline:hover { border-color: var(--text); background: var(--cream); }
+.btn-ivory { background: var(--ivory); color: var(--forest); font-weight: 600; }
+.btn-ivory:hover { background: #fff; transform: translateY(-2px); }
+.btn-glass { background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.22); color: #fff; }
+.btn-glass:hover { background: rgba(255,255,255,0.16); }
+.btn-outline { border-color: var(--border); color: var(--text); background: transparent; }
+.btn-outline:hover { border-color: var(--forest); background: var(--ivory-dark); }
 .btn-sm { padding: 8px 18px; font-size: 0.84rem; }
 
 .grid { display: grid; gap: 24px; }
@@ -50,8 +51,7 @@ img { max-width: 100%; height: auto; display: block; }
 
 .form-group { margin-bottom: 16px; }
 .form-label { display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 6px; }
-.form-control { width: 100%; padding: 12px 14px; border: 1px solid #ddd6ce; border-radius: 10px; font-family: inherit; font-size: 0.94rem; background: #fff; }
-.form-control:focus { outline: none; border-color: var(--primary-purple); }
+.form-control { width: 100%; padding: 12px 14px; border: 1px solid #d8d1c7; border-radius: 10px; font-family: inherit; font-size: 0.94rem; background: #fff; }
 .alert { padding: 12px 16px; border-radius: 10px; margin-bottom: 16px; }
 .alert-success { background: #e8f7f0; color: var(--accent-green); }
 .alert-error { background: #fdecea; color: #b42318; }
