@@ -12,7 +12,7 @@ $faqs = $db->query("SELECT * FROM distributor_content WHERE content_type = 'faq'
   <video autoplay muted loop playsinline poster="<?= e(url('assets/images/hero-wellness.png')) ?>" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;">
     <source src="<?= e(url('assets/images/gemini_generated_video.mp4')) ?>" type="video/mp4">
   </video>
-  <div style="position:absolute;inset:0;background:linear-gradient(135deg, rgba(22,17,58,0.82) 0%, rgba(46,49,146,0.68) 60%, rgba(142,42,158,0.58) 100%);z-index:1;"></div>
+  <div style="position:absolute;inset:0;background:rgba(10,10,18,0.30);z-index:1;"></div>
   <div class="container" style="position:relative;z-index:2;">
     <div class="grid grid-2" style="align-items:center;gap:48px;">
       <div class="reveal-left">
