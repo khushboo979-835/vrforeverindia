@@ -45,7 +45,6 @@ if ($currentLang === 'hi') {
       <nav class="nav-menu" id="navMenu">
         <a href="<?= e(url('products.php')) ?>"><?= e(t('nav_products')) ?></a>
         <a href="<?= e(url('about.php')) ?>"><?= e(t('nav_about')) ?></a>
-        <a href="<?= e(url('leadership.php')) ?>"><?= e(t('nav_leadership')) ?></a>
         <a href="<?= e(url('distributor.php')) ?>"><?= e(t('nav_distributor')) ?></a>
         <a href="<?= e(url('careers.php')) ?>"><?= e(t('nav_careers')) ?></a>
         <a href="<?= e(url('contact.php')) ?>"><?= e(t('nav_contact')) ?></a>

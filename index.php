@@ -100,7 +100,7 @@ $faqs = $db->query("SELECT * FROM distributor_content WHERE content_type = 'faq'
       </p>
     </div>
 
-    <div class="grid grid-4">
+    <div class="grid grid-3">
       <div class="forest-stat-card reveal-up"><div class="stat-num">100%</div><div style="font-size:0.88rem;opacity:0.8;">Natural Actives</div></div>
       <div class="forest-stat-card reveal-up"><div class="stat-num">500+</div><div style="font-size:0.88rem;opacity:0.8;">District Distributors</div></div>
       <div class="forest-stat-card reveal-up"><div class="stat-num">WHO</div><div style="font-size:0.88rem;opacity:0.8;">GMP Certified</div></div>
@@ -117,7 +117,7 @@ $faqs = $db->query("SELECT * FROM distributor_content WHERE content_type = 'faq'
       <h2>Crafted for <span class="gold-italic" style="color:var(--forest);">visible results.</span></h2>
     </div>
 
-    <div class="grid grid-4">
+    <div class="grid grid-3">
       <?php foreach ($featuredProducts as $prod): ?>
         <div class="cream-card reveal-up">
           <span class="cat-pill-badge"><?= e($prod['cat_' . getLang()] ?: $prod['cat_en']) ?></span>
