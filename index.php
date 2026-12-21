@@ -7,9 +7,13 @@ $featuredProducts = $db->query("SELECT p.*, c.name_en AS cat_en, c.name_hi AS ca
 $faqs = $db->query("SELECT * FROM distributor_content WHERE content_type = 'faq' AND status = 1 ORDER BY sort_order ASC LIMIT 4")->fetchAll();
 ?>
 
-<!-- 1. Dark Botanical Forest Green Hero + 3 Floating Product Cards -->
-<section class="section-forest" style="padding:140px 0 90px;min-height:94vh;display:flex;align-items:center;">
-  <div class="container">
+<!-- 1. Full-Bleed Lab-to-Product Video Hero + 3 Floating Product Cards -->
+<section class="section-forest" style="position:relative;overflow:hidden;padding:150px 0 90px;min-height:94vh;display:flex;align-items:center;">
+  <video autoplay muted loop playsinline poster="<?= e(url('assets/images/hero-wellness.png')) ?>" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;">
+    <source src="<?= e(url('assets/images/gemini_generated_video.mp4')) ?>" type="video/mp4">
+  </video>
+  <div style="position:absolute;inset:0;background:linear-gradient(135deg, rgba(22,17,58,0.82) 0%, rgba(46,49,146,0.68) 60%, rgba(142,42,158,0.58) 100%);z-index:1;"></div>
+  <div class="container" style="position:relative;z-index:2;">
     <div class="grid grid-2" style="align-items:center;gap:48px;">
       <div class="reveal-left">
         <span style="display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;border:1px solid rgba(229,211,179,0.28);font-size:0.74rem;letter-spacing:0.12em;color:var(--gold);margin-bottom:22px;">
